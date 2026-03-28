@@ -55,3 +55,19 @@ button {
 button:hover {
   background: #1d4ed8;
 }
+
+.link-button {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.link-button:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
